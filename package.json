@@ -27,7 +27,7 @@
     "vitepress": "1.6.4"
   },
   "dependencies": {
-    "markdown-it-footnote": "4.0.0"
+    "markdown-it-footnote": "4.1.0"
   },
   "simple-git-hooks": {
     "pre-commit": "npx lint-staged"
